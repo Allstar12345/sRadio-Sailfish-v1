@@ -6,7 +6,10 @@ You can find the new supported version here:
 https://allstarsoftware.x10.mx/sradio-mobile.html#sailfish
 
 The SHOUTcast API requires a private key, this is some you will need to get from them.
-The key goes in qml/shoutcast.js in the var DevKeyPart = "k=";
+The key goes in:
+qml/shoutcast.js in the
+var DevKeyPart = "k=";
+
 Your key goes after the k=
 
 
