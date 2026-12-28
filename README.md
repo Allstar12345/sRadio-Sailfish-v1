@@ -9,7 +9,8 @@ The SHOUTcast API requires a private key, this is some you will need to get from
 
 The key goes in:
 
-qml/shoutcast.js in the
+qml/shoutcast.js 
+in the
 var DevKeyPart = "k=";
 
 Your key goes after the k=
