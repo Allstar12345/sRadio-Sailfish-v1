@@ -18,3 +18,6 @@ var DevKeyPart = "k=";
 Your key goes after the k=
 
 
+
+sRadio v1 is based on: https://github.com/wdehoog/shoutcast-sailfish
+
