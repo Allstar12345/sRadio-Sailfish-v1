@@ -2,8 +2,10 @@
 This is the source code for the legacy v1 of sRadio - Internet Radio for Saillfish OS
 
 
-You can find the new supported version here:
+
+You can find the new supported v2 version here:
 https://allstarsoftware.x10.mx/sradio-mobile.html#sailfish
+
 
 The SHOUTcast API requires a private key, this is some you will need to get from them.
 
