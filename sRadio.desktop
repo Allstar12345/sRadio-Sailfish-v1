@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+
+# comment below for Sailjail test needed for SFOS 4.2
+X-Nemo-Application-Type=silica-qt5
+
+Icon=sRadio
+Exec = sRadio
+Name = sRadio
+
+
+[X-Sailjail]
+OrganizationName=AllstarSoftware
+ApplicationName=sRadio
+Permissions=Audio;Internet;UserDirs;RemovableMedia;MediaIndexing
+
